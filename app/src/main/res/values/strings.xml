@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Studycards</string>
+    <string name="show_alert">Show Alert</string>
+    <string name="show_progress">Loading...</string>
+    <string name="pick_date">Pick Date</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="notification_title">Study Reminder</string>
+    <string name="notification_text">Review Animals card!</string>
+</resources>
